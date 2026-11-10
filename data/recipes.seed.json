@@ -1,0 +1,71 @@
+[
+  {
+    "id": "teri-chicken",
+    "title": "鶏の照り焼き",
+    "sourceUrl": "https://cookpad.com/",
+    "sourceMedia": "cookpad",
+    "genre": "和食",
+    "servingsBase": 2,
+    "ingredients": [
+      { "name": "鶏もも肉", "amount": 300, "unit": "g" },
+      { "name": "しょうゆ", "amount": 2, "unit": "大さじ" },
+      { "name": "みりん", "amount": 2, "unit": "大さじ" },
+      { "name": "砂糖", "amount": 1, "unit": "大さじ" },
+      { "name": "塩", "amount": null, "unit": "適量" }
+    ],
+    "steps": [
+      "鶏肉の余分な脂を取り、塩をふる。",
+      "フライパンで皮目から焼く。",
+      "しょうゆ・みりん・砂糖を加えて絡める。"
+    ],
+    "memo": "余熱で中まで火を通す。",
+    "createdAt": "2026-09-11T00:00:00.000Z",
+    "updatedAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "peperoncino",
+    "title": "ペペロンチーノ",
+    "sourceUrl": "https://www.youtube.com/",
+    "sourceMedia": "youtube",
+    "genre": "イタリアン",
+    "servingsBase": 1,
+    "ingredients": [
+      { "name": "スパゲッティ", "amount": 100, "unit": "g" },
+      { "name": "にんにく", "amount": 1, "unit": "片" },
+      { "name": "唐辛子", "amount": 1, "unit": "本" },
+      { "name": "オリーブオイル", "amount": 2, "unit": "大さじ" },
+      { "name": "塩", "amount": null, "unit": "適量" }
+    ],
+    "steps": [
+      "パスタを塩を入れた湯でゆでる。",
+      "フライパンでにんにくと唐辛子をオイルで炒める。",
+      "ゆで汁少々とパスタを加えて絡める。"
+    ],
+    "memo": "動画は火力の上げどころだけ見た。",
+    "createdAt": "2026-09-11T00:00:00.000Z",
+    "updatedAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "tofu-champuru",
+    "title": "豆腐チャンプルー",
+    "sourceUrl": "https://www.instagram.com/",
+    "sourceMedia": "instagram",
+    "genre": "沖縄",
+    "servingsBase": 2,
+    "ingredients": [
+      { "name": "木綿豆腐", "amount": 1, "unit": "丁" },
+      { "name": "豚バラ", "amount": 100, "unit": "g" },
+      { "name": "もやし", "amount": 100, "unit": "g" },
+      { "name": "卵", "amount": 1, "unit": "個" },
+      { "name": "かつお節", "amount": null, "unit": "適量" }
+    ],
+    "steps": [
+      "豆腐の水気を切って大きめに切る。",
+      "豚バラを炒め、豆腐を加えて焼き色をつける。",
+      "もやしと溶き卵を入れ、かつお節を振る。"
+    ],
+    "memo": "インスタの分量は目安。豆腐は崩しすぎない。",
+    "createdAt": "2026-09-11T00:00:00.000Z",
+    "updatedAt": "2026-09-11T00:00:00.000Z"
+  }
+]
