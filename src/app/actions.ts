@@ -14,8 +14,15 @@ export async function createRecipeAction(
   if (!parsed.ok) {
     return { error: parsed.error };
   }
-  const recipe = await createRecipe(parsed.value);
-  redirect(`/recipes/${recipe.id}`);
+  let id: string;
+  try {
+    const recipe = await createRecipe(parsed.value);
+    id = recipe.id;
+  } catch {
+    return { error: SAVE_ERROR };
+  }
+  // redirect は例外で遷移するので try の外で呼ぶ
+  redirect(`/recipes/${id}`);
 }
 
 export async function updateRecipeAction(
@@ -30,12 +37,19 @@ export async function updateRecipeAction(
   if (!parsed.ok) {
     return { error: parsed.error };
   }
-  const recipe = await updateRecipe(id, parsed.value);
+  let recipe: Awaited<ReturnType<typeof updateRecipe>>;
+  try {
+    recipe = await updateRecipe(id, parsed.value);
+  } catch {
+    return { error: SAVE_ERROR };
+  }
   if (!recipe) {
     return { error: "レシピが見つかりません" };
   }
   redirect(`/recipes/${recipe.id}`);
 }
+
+const SAVE_ERROR = "保存に失敗しました。もう一度試してください";
 
 function formDataToRaw(formData: FormData) {
   return {

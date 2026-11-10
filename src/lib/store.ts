@@ -67,9 +67,14 @@ async function readAll(): Promise<Recipe[]> {
 
 async function writeAll(recipes: Recipe[]): Promise<void> {
   await mkdir(dataDir, { recursive: true });
-  await writeFile(tempFile, `${JSON.stringify(recipes, null, 2)}\n`, "utf8");
-  await rm(dataFile, { force: true });
-  await rename(tempFile, dataFile);
+  try {
+    await writeFile(tempFile, `${JSON.stringify(recipes, null, 2)}\n`, "utf8");
+    // rename は既存ファイルを上書きする。先に消すと失敗時に正が無くなる
+    await rename(tempFile, dataFile);
+  } catch (error) {
+    await rm(tempFile, { force: true });
+    throw error;
+  }
 }
 
 async function ensureDataFile(): Promise<void> {
