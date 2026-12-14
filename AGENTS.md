@@ -37,3 +37,14 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 3. 最小のコード変更をする
 4. `npm test` と `npm run typecheck` を通す
 5. 設計と実装がずれたら設計書も更新する
+
+## 作業の進め方（Claude Code / Cursor 共通）
+
+- やることは GitHub Issue に書く
+- 新しいセッションの最初に `HANDOFF.md` と関係する Issue を読む
+- 作業の区切りで必ずコミットし、`HANDOFF.md` を更新する（push は区切りのときだけでよい）
+- 大事な判断は `docs/decisions/` に3行メモ（決めたこと・理由・見直す条件）で残す
+- 秘密情報（APIキー、`.env`、トークン）や個人情報は、ファイルにもコミットにも書かない
+- 1コミットは小さくする
+
+Claude Code への指示の例: `docs/claude-prompts.md`
